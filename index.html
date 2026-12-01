@@ -36,23 +36,30 @@
       touch-action: none;
     }
 
-    body {
-      position: fixed;
-      inset: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: white;
-      background: #000;
-    }
+body {
+  position: fixed;
+  inset: 0;
+  padding-top: env(safe-area-inset-top);
 
-    #gameCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100dvh;
-      display: block;
-      background: #000;
-      touch-action: none;
-    }
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background: #000;
+}
+
+#gameCanvas {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: env(safe-area-inset-top);
+  bottom: 0;
+
+  width: 100vw;
+  height: calc(100dvh - env(safe-area-inset-top));
+
+  display: block;
+  background: #000;
+  touch-action: none;
+}
 
     /* -------------------------------------------------
        TOP UI
