@@ -1,3 +1,4 @@
+
 {
   "id": "./",
   "name": "Infinity Snake",
@@ -5,11 +6,7 @@
   "description": "A classic snake game with infinity wrap-around edges.",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "fullscreen",
-  "display_override": [
-    "fullscreen",
-    "standalone"
-  ],
+  "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
   "orientation": "portrait",
